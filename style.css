@@ -1,0 +1,22 @@
+body{
+ font-family: Arial, sans-serif;
+ padding: 20px;}
+
+
+input, textarea, button {
+ display: block;
+ width: 100%;
+ margin-bottom: 15px;
+ padding: 8px;
+ font-size: 16px;}
+
+
+article {
+ border: 1px solid #ccc;
+ padding: 15px;
+ margin-top: 20px;}
+
+
+.date {
+ font-size: 14px;
+ color: #666;}
